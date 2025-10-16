@@ -1,0 +1,22 @@
+scan thru the root directory folder structure like in reverse chronicle order 
+
+1711321739034->profile.properties
+1711321739034->trackLog.csv
+
+1711502934887->profile.properties
+1711502934887->trackLog.csv
+
+read profile.properties and create document in VehicleProfile collection in Mongodb if exists
+
+read profile.properties and create document in Trips collection in Mongodb for VehicleProfile document
+
+read trackLog.csv at same level and create documents in TripLog collection with oid as relation key obtained from profile.properties
+
+Prompt for source folder along with argument below
+
+While running accept the command line parameter to confirm if folder exists, then present the skip, update or drop and re-create the documents. 
+
+If no argument passed default skip. Log the info from profile.properties in console for each action
+
+Create a python script to perform the above actions with mongodb connection.
+Save Mongodb connection in db/conn.py and in .env file. and use .env at priority
