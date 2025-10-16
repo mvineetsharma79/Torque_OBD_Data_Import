@@ -101,6 +101,44 @@ python process_vehicle_data.py /path/to/your/data/folder drop
 
 ```
 
+## Sample Output
+```
+Processing folder: 1711502934887
+
+==================================================
+Folder: 1711502934887
+Action: skip
+Profile Information:
+  profile: ciaz
+  time: 13770.489
+  distanceWhilstConnectedToOBD: 152.3930931079433
+  distance: 152.3930931079433
+==================================================
+Created VehicleProfile with ID: 68f09c02ffc7e8fb91f8f4cb
+Created Trip with ID: 68f09c02ffc7e8fb91f8f4cc
+Created 12978 TripLog documents
+Processed 12978 track log entries
+
+Processing folder: 1711321739034
+
+==================================================
+Folder: 1711321739034
+Action: skip
+Profile Information:
+  profile: ciaz
+  time: 0.0
+  distanceWhilstConnectedToOBD: 2.907756195899106
+  distance: 2.907756195899106
+==================================================
+Created VehicleProfile with ID: 68f09c05ffc7e8fb91f9277f
+Created Trip with ID: 68f09c05ffc7e8fb91f92780
+No track logs to process for trip: 68f09c05ffc7e8fb91f92780
+Processed 0 track log entries
+
+Processing completed: 79/79 folders processed successfully
+```
+
+
 # Features
 * **Reverse chronological processing:** Processes folders from newest to oldest
 
