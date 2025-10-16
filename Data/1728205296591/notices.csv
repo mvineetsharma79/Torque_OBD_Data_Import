@@ -1,0 +1,5 @@
+1728205296599,org.prowl.torque.map.notices.TripNotice,19.14550605,73.07995219,Trip started
+1728205835080,org.prowl.torque.map.notices.AlarmNotice,19.16236475,73.0753636,Alarm 'battery ' reads: 11.8 V
+Alarm trigger is: 12.2 V
+
+1728207039232,org.prowl.torque.map.notices.TripNotice,19.15533589,73.07420478,Trip resumed after: 02 minutes 13 seconds
