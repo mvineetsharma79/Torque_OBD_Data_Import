@@ -1,0 +1,22 @@
+{
+  "_id": {
+    "$oid": "68f09bddffc7e8fb91f555ea"
+  },
+  "vehicleId": "1731657156122",
+  "timestamp": {
+    "$date": "2024-11-15T13:22:36.122Z"
+  },
+  "folderName": "1731657156122",
+  "profileData": {
+    "distanceWhilstConnectedToOBD": "1.6117153337436252",
+    "distance": "1.6117153337436252",
+    "profile": "ciaz",
+    "time": "710.585"
+  },
+  "createdAt": {
+    "$date": "2025-10-16T12:46:45.088Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-16T12:46:45.088Z"
+  }
+}
